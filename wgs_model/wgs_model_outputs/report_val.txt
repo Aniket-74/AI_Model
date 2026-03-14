@@ -1,0 +1,25 @@
+WGS Mutation Classifier — VAL Report
+============================================================
+
+accuracy            : 0.9667
+f1_macro            : 0.9712
+f1_weighted         : 0.9667
+mcc                 : 0.9617
+
+============================================================
+
+                   precision    recall  f1-score   support
+
+ Loss-of-Function     0.9662    0.9524    0.9592       210
+ Gain-of-Function     0.9417    0.9238    0.9327       210
+Neutral/Passenger     1.0000    1.0000    1.0000       241
+ Oncogenic Driver     0.9774    0.9611    0.9692       180
+ Tumor Suppressor     0.9405    0.9576    0.9489       165
+  Drug Resistance     0.9055    0.9583    0.9312       120
+Splicing Altering     1.0000    1.0000    1.0000       105
+CNV Amplification     1.0000    1.0000    1.0000        75
+Structural/Fusion     1.0000    1.0000    1.0000        45
+
+         accuracy                         0.9667      1351
+        macro avg     0.9701    0.9726    0.9712      1351
+     weighted avg     0.9670    0.9667    0.9667      1351

@@ -1,0 +1,11 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pth
+*.pt
+*.h5
+*.model
+*.zip
+dataset/
+venv/
+env/
